@@ -58,14 +58,14 @@
       <button id="copy-article" type="button" hidden>Copy article for AI</button>
       <a id="article-text" href="{{ page.plain | relative_url }}">Plain text</a>
       {% endif %}
-      <a href="{{ page.source | default: 'https://github.com/webcustoms-dev/ges_public' }}">GitHub</a>
+      <a href="https://github.com/webcustoms-dev/ges_public">GES on GitHub</a>
     </nav>
   </header>
   {% if page.plain %}<div id="copy-status" role="status"></div>{% endif %}
   <main>{% if page.topic %}<article><div class="kicker">{{ page.topic | escape }}</div>{% endif %}
     {{ content }}
   {% if page.topic %}</article>{% endif %}</main>
-  <footer><span>Ray Guthrie · Guthrie E Services, LLC</span><nav aria-label="More from GES"><a href="{{ '/' | relative_url }}">Topics</a><a href="https://webcustomsworkspace.getoutline.com/s/guthrie-e-services">Public wiki</a></nav></footer>
+  <footer><span>Ray Guthrie · Guthrie E Services, LLC</span><nav aria-label="More from GES">{% if page.source %}<a href="{{ page.source }}">Article source</a>{% endif %}<a href="{{ '/' | relative_url }}">Topics</a><a href="https://webcustomsworkspace.getoutline.com/s/guthrie-e-services">Public wiki</a></nav></footer>
   {% if page.plain %}
   <script>
     // Load the public text ahead of the click so the clipboard write is a user action.

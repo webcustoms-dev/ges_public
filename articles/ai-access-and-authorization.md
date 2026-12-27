@@ -4,6 +4,8 @@
 
 A response to Tim Matula’s [“Your AI made a mistake. Who answers for it?”](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
 
+**[More context on GitHub](https://github.com/webcustoms-dev/ges_public/blob/main/topics/ai-accountability/README.md)** — Compare the two instructions side by side, review the sources and explore the discussion questions.
+
 Tim, if a customer calls about a quote that came from my company, I’ll take the call. I agree with you that a business should decide in advance who handles that conversation. I have a second question for the company running the AI. **If your service acted against my instructions, what part of that mistake do you own?**
 
 Suppose I connect a hosted AI service to my email. Some days I want it to send quotes for me.
@@ -102,7 +104,7 @@ Tim, I’ll explain to my customer what happened and work to put it right. I’l
 
 ## Discuss the two quotes with an AI assistant
 
-[Share the complete discussion](https://webcustoms-dev.github.io/ges_public/ai-accountability/) · [Plain text](https://webcustoms-dev.github.io/ges_public/ai-accountability.txt) · [AI accountability topic](https://github.com/webcustoms-dev/ges_public/blob/main/topics/ai-accountability/README.md) · [Public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Tim Matula’s original article](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
+[Share the complete discussion](https://webcustoms-dev.github.io/ges_public/ai-accountability/) · [Plain text](https://webcustoms-dev.github.io/ges_public/ai-accountability.txt) · [All GES topics on GitHub](https://github.com/webcustoms-dev/ges_public#topics) · [Public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Tim Matula’s original article](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
 
 Paste the public article URL into a chat with web access. If it can’t open the page, use **Copy article for AI** on the public page or attach the plain-text version. This page includes the case, both perspectives, links to the sources and questions for discussion.
 
