@@ -29,7 +29,7 @@ Four versions of the same $5,000 quote illustrate where responsibility can shift
 
 ## Discuss this topic
 
-Paste [this public article link](https://webcustoms-dev.github.io/ges_public/ai-accountability/) into a chat with web access. It includes the complete response, sources and questions in a single HTML page. If the chat cannot open links, choose **Copy article for AI** on the public article and paste the text into your chat. You can also attach [the plain-text file](https://webcustoms-dev.github.io/ges_public/ai-accountability.txt) with the same material.
+Open the [public article](https://webcustoms-dev.github.io/ges_public/ai-accountability/), choose **Copy article for AI** and paste it into your chat. The [plain-text file](https://webcustoms-dev.github.io/ges_public/ai-accountability.txt) contains the same research request and full article. It asks the assistant to check the public links, search GES on GitHub and the public wiki, compare Tim’s and Ray’s positions and identify any gaps in the evidence.
 
 > What did the business authorize on Monday and Tuesday? Give the strongest case for the business and the strongest case for the provider. Which records would settle the disagreement? How would your answer change if the user had enabled automatic sending, or if the provider had promised to require approval? Separate what the cited law says from what you think would be fair.
 

@@ -55,7 +55,7 @@
     <a class="brand" href="{{ '/' | relative_url }}"><span class="mark">GES</span>Guthrie E Services, LLC</a>
     <nav aria-label="Reading options">
       {% if page.plain %}
-      <button id="copy-article" type="button" hidden>Copy article for AI</button>
+      <button id="copy-article" type="button" title="Copy the article and a request to check all public links, search GitHub and the wiki, and find independent sources" hidden>Copy article for AI</button>
       <a id="article-text" href="{{ page.plain | relative_url }}">Plain text</a>
       {% endif %}
       <a href="https://github.com/webcustoms-dev/ges_public">GES on GitHub</a>
@@ -82,9 +82,9 @@
         button.addEventListener('click', async () => {
           try {
             await navigator.clipboard.writeText(article)
-            status.textContent = 'Article and sources copied. Paste them into your chat.'
+            status.textContent = 'Research request, article and source links copied. Paste them into your chat.'
           } catch {
-            status.textContent = 'Open Plain text to select and copy the article.'
+            status.textContent = 'Open Plain text to copy the research request and article.'
           }
         })
         button.hidden = false

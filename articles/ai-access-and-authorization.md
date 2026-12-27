@@ -106,7 +106,7 @@ Tim, I’ll explain to my customer what happened and work to put it right. I’l
 
 [Share the complete discussion](https://webcustoms-dev.github.io/ges_public/ai-accountability/) · [Plain text](https://webcustoms-dev.github.io/ges_public/ai-accountability.txt) · [All GES topics on GitHub](https://github.com/webcustoms-dev/ges_public#topics) · [Public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Tim Matula’s original article](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
 
-Paste the public article URL into a chat with web access. If it can’t open the page, use **Copy article for AI** on the public page or attach the plain-text version. This page includes the case, both perspectives, links to the sources and questions for discussion.
+Choose **Copy article for AI** on the public page and paste the result into your chat. It includes the full article and asks the assistant to check every public link, search the GES GitHub repository and wiki, find independent sources and flag anything it couldn’t verify. The plain-text version includes the same request.
 
 **The point of agreement.** Tim Matula argues that businesses should decide who answers to customers, limit access, keep records and review consequential actions. Ray Guthrie agrees the business should answer the customer. He asks who answers to the business when the system acts beyond the authority granted.
 

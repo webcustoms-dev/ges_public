@@ -12,4 +12,4 @@ Engineering notes and commentary by Ray Guthrie · [GES Public Wiki](https://web
 
 Choose a topic for its overview or share the featured article for the complete discussion. Each published article contains its sources and questions on one page.
 
-For an AI conversation, paste the article URL into a chat with web access. If the chat cannot retrieve the page, open it in your browser and choose **Copy article for AI**. You can also copy or attach the plain-text version with the same sources. [Browse all published articles](https://webcustoms-dev.github.io/ges_public/).
+For an AI conversation, choose **Copy article for AI** on the published article. Paste the result into your chat or attach the plain-text version. Both include the article and a request to check every public link, search the GES repository and wiki, and cite independent evidence. [Browse all published articles](https://webcustoms-dev.github.io/ges_public/).

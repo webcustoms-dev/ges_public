@@ -3,4 +3,14 @@ layout: null
 permalink: /ai-accountability.txt
 sitemap: false
 ---
+{% include ai-research.txt %}
+
+## AI accountability
+
+Read Tim Matula’s original LinkedIn article and Ray Guthrie’s [response on GitHub](https://github.com/webcustoms-dev/ges_public/blob/main/articles/ai-access-and-authorization.md). Compare their positions on who answers to the customer and who answers to the business. Check the linked GES topic notes and wiki entry.
+
+Using the Monday and Tuesday quotes, separate account access from authorization to send. Who controlled the final step and what evidence would settle a dispute? Check the current status of S. 5051 and distinguish applicable law, proposed legislation, provider terms and Ray’s recommendations. Explain what an independent audit could establish and what it could miss.
+
+---
+
 {% include_relative articles/ai-access-and-authorization.md %}
