@@ -102,7 +102,7 @@ Tim, I’ll explain to my customer what happened and work to put it right. I’l
 
 ## Discuss the two quotes with an AI assistant
 
-[Full text for an AI session](https://raw.githubusercontent.com/webcustoms-dev/ges_public/main/articles/ai-access-and-authorization.md) · [Public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Tim Matula’s original article](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
+[AI accountability topic](https://github.com/webcustoms-dev/ges_public/tree/main/topics/ai-accountability) · [Full text for an AI session](https://raw.githubusercontent.com/webcustoms-dev/ges_public/main/articles/ai-access-and-authorization.md) · [Public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Tim Matula’s original article](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
 
 Paste the full-text link into a chat that can open public URLs. If the chat can’t fetch it, paste the text or attach the Markdown file. This page includes the case, both perspectives, links to the sources and questions for discussion.
 
