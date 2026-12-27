@@ -97,3 +97,25 @@ On Monday, the auditor could match my instruction to the message the mail servic
 In this proposed design, the business would keep its own copy of the evidence, outside the sole control of the service under review. It could retain a reference to the approved quote in its own records without copying the customer’s entire mailbox. If a provider doesn’t expose an event, the audit should say what it couldn’t verify. A missing record alone can’t prove that nobody ever gave approval.
 
 Tim, I’ll explain to my customer what happened and work to put it right. I’ll also explain why I gave the service access. **If the provider says I authorized Tuesday’s email, it should be able to show me where I said yes.**
+
+---
+
+## Discuss the two quotes with an AI assistant
+
+[Full text for an AI session](https://raw.githubusercontent.com/webcustoms-dev/ges_public/main/articles/ai-access-and-authorization.md) · [Public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Tim Matula’s original article](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
+
+Paste the full-text link into a chat that can open public URLs. If the chat can’t fetch it, paste the text or attach the Markdown file. This page includes the case, both perspectives, links to the sources and questions for discussion.
+
+**The point of agreement.** Tim Matula argues that businesses should decide who answers to customers, limit access, keep records and review consequential actions. Ray Guthrie agrees the business should answer the customer. He asks who answers to the business when the system acts beyond the authority granted.
+
+**The strongest challenge to Ray’s position.** A business chose the service and gave it permission to send mail. If it could have required a person to click Send or disconnected the sending feature, how much responsibility should it retain? Consider whether the business actually had those options and whether the provider honored the controls it offered.
+
+### A starting question
+
+> What did the business authorize on Monday and Tuesday? Give the strongest case for the business and the strongest case for the provider. Which records would settle the disagreement? How would your answer change if the user had enabled automatic sending, or if the provider had promised to require approval? Separate what the cited law says from what you think would be fair.
+
+### A follow-up for anyone designing an audit
+
+> Assume the provider’s log says “sent,” the user’s instruction says “wait,” and there’s no approval record. What does that evidence establish? What’s still unknown? What could an independent system such as the proposed PeopleBot audit capture or prevent, and what would remain outside its view?
+
+The quotes and purchase scenarios are hypothetical. The proportionality principle is Ray’s argument. The legal discussion reflects the sources as of December 26, 2026. The linked bill and the proposed PeopleBot audit are distinct proposals.
