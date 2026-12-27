@@ -1,0 +1,17 @@
+---
+layout: ges
+title: Topics
+description: Public engineering notes and commentary by Ray Guthrie at Guthrie E Services, LLC.
+---
+<div class="kicker">Guthrie E Services</div>
+<h1>Engineering notes</h1>
+<p>Articles and discussion questions by Ray Guthrie</p>
+{% assign articles = site.pages | where_exp: "item", "item.topic" | sort: "topic" %}
+{% for item in articles %}
+<section class="entry">
+  <div class="kicker">{{ item.topic | escape }}</div>
+  <h2><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h2>
+  <p>{{ item.description | escape }}</p>
+  <div class="tools"><a href="{{ item.url | relative_url }}">Read the article</a>{% if item.plain %}<a href="{{ item.plain | relative_url }}">Plain text for an AI chat</a>{% endif %}</div>
+</section>
+{% endfor %}

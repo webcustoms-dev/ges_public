@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · Guthrie E Services</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="author" content="Ray Guthrie">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.topic %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="Guthrie E Services">
+  {% if page.plain %}<link rel="alternate" type="text/plain" href="{{ page.plain | absolute_url }}" title="Full text">{% endif %}
+  <style>
+    :root{--paper:#f9f8f3;--ink:#142b37;--teal:#006861;--mid:#46616a;--rule:#c5d1cc;--wash:#e6efea}
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--ink);background:var(--paper);font:1.2rem/1.7 Georgia,serif;overflow-wrap:anywhere}
+    header,footer,nav,.kicker,h2,h3,.byline,.tools{font-family:system-ui,sans-serif}
+    a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:.16em}
+    a:hover{text-decoration-thickness:2px}
+    a:focus-visible{outline:3px solid #d36722;outline-offset:4px}
+    header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.25rem 0;margin:0 auto;width:min(94%,69rem);font-size:.9rem}
+    header{border-bottom:1px solid var(--rule)}
+    footer{border-top:1px solid var(--rule);color:var(--mid);margin-top:4.5rem;padding-bottom:2.8rem}
+    .brand{display:inline-flex;align-items:center;gap:.8rem;color:var(--ink);font-weight:650;text-decoration:none}
+    .mark{letter-spacing:.065em;background:var(--ink);padding:.26rem .62rem;color:white;font-weight:800;border-bottom:3px solid var(--teal)}
+    nav,.tools{display:flex;flex-wrap:wrap;gap:.7rem 1.2rem;font-size:.93rem}
+    main{max-width:45rem;margin:clamp(2rem,6vw,5rem) auto 0;width:89%}
+    .kicker{font-size:.81rem;letter-spacing:.13em;font-weight:750;text-transform:uppercase;color:var(--teal)}
+    h1{font-size:clamp(2.3rem,6.8vw,4.05rem);font-weight:500;letter-spacing:-.035em;line-height:1.065;margin:.8rem 0 1.45rem;text-wrap:balance}
+    h1+p,.byline{font:500 .96rem/1.55 system-ui,sans-serif;color:var(--mid)}
+    h1+p em{font-style:normal}
+    h2{font-size:1.52rem;line-height:1.27;margin:2.8rem 0 1rem;letter-spacing:-.022em}
+    h3{font-size:1.15rem;line-height:1.5;margin-top:2rem}
+    p{margin:1.05em 0}strong{font-weight:700}ul,ol{padding-left:1.4rem}li{margin:.8rem 0}li::marker{color:var(--teal);font-weight:bold}
+    code{font-size:.88em;background:var(--wash);padding:.1em .22em}
+    blockquote{margin:1.4rem 0;background:var(--wash);padding:.15rem 1.35rem;border-left:4px solid var(--teal)}
+    hr{border:0;border-top:1px solid var(--rule);margin:3rem 0 2rem}
+    .entry{margin:2.2rem 0;padding:1.8rem 0;border-block:1px solid var(--rule)}
+    .entry h2{margin:.5rem 0;font:500 2rem/1.25 Georgia,serif}
+    @media(max-width:40rem){body{font-size:1.1rem}header,footer{width:89%}h2{font-size:1.35rem}}
+    @media print{body{background:white;color:black;font-size:11pt}header,footer,.tools{display:none}main{max-width:none;margin:0;width:100%}a{color:inherit}h2,h3{break-after:avoid}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ '/' | relative_url }}"><span class="mark">GES</span>Guthrie E Services, LLC</a>
+    <nav aria-label="Reading options">
+      {% if page.plain %}<a href="{{ page.plain | relative_url }}">Plain text</a>{% endif %}
+      <a href="{{ page.source | default: 'https://github.com/webcustoms-dev/ges_public' }}">GitHub</a>
+    </nav>
+  </header>
+  <main>{% if page.topic %}<article><div class="kicker">{{ page.topic | escape }}</div>{% endif %}
+    {{ content }}
+  {% if page.topic %}</article>{% endif %}</main>
+  <footer><span>Ray Guthrie · Guthrie E Services, LLC</span><nav aria-label="More from GES"><a href="{{ '/' | relative_url }}">Topics</a><a href="https://webcustomsworkspace.getoutline.com/s/guthrie-e-services">Public wiki</a></nav></footer>
+</body>
+</html>

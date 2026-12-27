@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /ai-accountability.txt
+sitemap: false
+---
+{% include_relative articles/ai-access-and-authorization.md %}
