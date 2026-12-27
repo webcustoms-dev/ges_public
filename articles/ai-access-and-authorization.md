@@ -102,9 +102,9 @@ Tim, I’ll explain to my customer what happened and work to put it right. I’l
 
 ## Discuss the two quotes with an AI assistant
 
-[AI accountability topic](https://github.com/webcustoms-dev/ges_public/tree/main/topics/ai-accountability) · [Full text for an AI session](https://raw.githubusercontent.com/webcustoms-dev/ges_public/main/articles/ai-access-and-authorization.md) · [Public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Tim Matula’s original article](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
+[Share the complete discussion](https://webcustoms-dev.github.io/ges_public/ai-accountability/) · [Plain text](https://webcustoms-dev.github.io/ges_public/ai-accountability.txt) · [AI accountability topic](https://github.com/webcustoms-dev/ges_public/blob/main/topics/ai-accountability/README.md) · [Public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Tim Matula’s original article](https://www.linkedin.com/pulse/your-ai-made-mistake-who-answers-tim-matula-q3nqc/)
 
-Paste the full-text link into a chat that can open public URLs. If the chat can’t fetch it, paste the text or attach the Markdown file. This page includes the case, both perspectives, links to the sources and questions for discussion.
+Paste the public article URL into a chat with web access. If it can’t open the page, use **Copy article for AI** on the public page or attach the plain-text version. This page includes the case, both perspectives, links to the sources and questions for discussion.
 
 **The point of agreement.** Tim Matula argues that businesses should decide who answers to customers, limit access, keep records and review consequential actions. Ray Guthrie agrees the business should answer the customer. He asks who answers to the business when the system acts beyond the authority granted.
 

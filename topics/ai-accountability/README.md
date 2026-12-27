@@ -1,6 +1,6 @@
 # AI accountability
 
-Ray Guthrie · Guthrie E Services, LLC · [All GES topics](https://github.com/webcustoms-dev/ges_public#topics) · [Topic text for an AI chat](https://raw.githubusercontent.com/webcustoms-dev/ges_public/main/topics/ai-accountability/README.md)
+Ray Guthrie · Guthrie E Services, LLC · [All GES topics](https://github.com/webcustoms-dev/ges_public#topics) · [Share this discussion](https://webcustoms-dev.github.io/ges_public/ai-accountability/) · [Plain text](https://webcustoms-dev.github.io/ges_public/ai-accountability.txt)
 
 If I give an AI access to send email, how does the company running it prove that I authorized **this** email?
 
@@ -25,11 +25,11 @@ The example is hypothetical. The technical distinction is real. Under [Gmail’s
 
 Four versions of the same $5,000 quote illustrate where responsibility can shift between a user, a hosted AI provider and an email integration. The article also explores how an independent audit could reconstruct the decision.
 
-[Read on GitHub](https://github.com/webcustoms-dev/ges_public/blob/main/articles/ai-access-and-authorization.md) · [Read in the public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Full article for an AI chat](https://raw.githubusercontent.com/webcustoms-dev/ges_public/main/articles/ai-access-and-authorization.md)
+[Read the full discussion](https://webcustoms-dev.github.io/ges_public/ai-accountability/) · [Read in the public wiki](https://webcustomsworkspace.getoutline.com/s/guthrie-e-services/doc/ill-answer-to-my-customer-who-answers-to-me-djcsnts7FP) · [Article source](https://github.com/webcustoms-dev/ges_public/blob/main/articles/ai-access-and-authorization.md)
 
 ## Discuss this topic
 
-Paste the link to the [topic overview](https://raw.githubusercontent.com/webcustoms-dev/ges_public/main/topics/ai-accountability/README.md) or the [full article](https://raw.githubusercontent.com/webcustoms-dev/ges_public/main/articles/ai-access-and-authorization.md) into a chat with web access. If the chat can’t open links, paste the text or attach the Markdown file.
+Paste [this public article link](https://webcustoms-dev.github.io/ges_public/ai-accountability/) into a chat with web access. It includes the complete response, sources and questions in a single HTML page. If the chat cannot open links, choose **Copy article for AI** on the public article and paste the text into your chat. You can also attach [the plain-text file](https://webcustoms-dev.github.io/ges_public/ai-accountability.txt) with the same material.
 
 > What did the business authorize on Monday and Tuesday? Give the strongest case for the business and the strongest case for the provider. Which records would settle the disagreement? How would your answer change if the user had enabled automatic sending, or if the provider had promised to require approval? Separate what the cited law says from what you think would be fair.
 

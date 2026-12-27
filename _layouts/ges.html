@@ -20,6 +20,11 @@
     body{margin:0;color:var(--ink);background:var(--paper);font:1.2rem/1.7 Georgia,serif;overflow-wrap:anywhere}
     header,footer,nav,.kicker,h2,h3,.byline,.tools{font-family:system-ui,sans-serif}
     a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:.16em}
+    nav{align-items:center}
+    #copy-article{font:inherit;font-weight:600;color:white;background:var(--teal);border:0;border-radius:.3rem;padding:.55rem .85rem;cursor:pointer}
+    #copy-article:hover{background:#004d48}
+    #copy-article:focus-visible{outline:3px solid #d36722;outline-offset:4px}
+    #copy-status:not(:empty){box-sizing:border-box;display:block;width:min(94%,69rem);margin:.75rem auto;padding:.8rem 1rem;background:var(--wash);font:500 .95rem/1.5 system-ui,sans-serif}
     a:hover{text-decoration-thickness:2px}
     a:focus-visible{outline:3px solid #d36722;outline-offset:4px}
     header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.25rem 0;margin:0 auto;width:min(94%,69rem);font-size:.9rem}
@@ -49,13 +54,45 @@
   <header>
     <a class="brand" href="{{ '/' | relative_url }}"><span class="mark">GES</span>Guthrie E Services, LLC</a>
     <nav aria-label="Reading options">
-      {% if page.plain %}<a href="{{ page.plain | relative_url }}">Plain text</a>{% endif %}
+      {% if page.plain %}
+      <button id="copy-article" type="button" hidden>Copy article for AI</button>
+      <a id="article-text" href="{{ page.plain | relative_url }}">Plain text</a>
+      {% endif %}
       <a href="{{ page.source | default: 'https://github.com/webcustoms-dev/ges_public' }}">GitHub</a>
     </nav>
   </header>
+  {% if page.plain %}<div id="copy-status" role="status"></div>{% endif %}
   <main>{% if page.topic %}<article><div class="kicker">{{ page.topic | escape }}</div>{% endif %}
     {{ content }}
   {% if page.topic %}</article>{% endif %}</main>
   <footer><span>Ray Guthrie · Guthrie E Services, LLC</span><nav aria-label="More from GES"><a href="{{ '/' | relative_url }}">Topics</a><a href="https://webcustomsworkspace.getoutline.com/s/guthrie-e-services">Public wiki</a></nav></footer>
+  {% if page.plain %}
+  <script>
+    // Load the public text ahead of the click so the clipboard write is a user action.
+    (async () => {
+      const button = document.getElementById('copy-article')
+      const status = document.getElementById('copy-status')
+      const plain = document.getElementById('article-text')
+      if (!navigator.clipboard?.writeText) return
+      try {
+        const response = await fetch(plain.href)
+        if (!response.ok || !response.headers.get('content-type')?.startsWith('text/plain')) return
+        const article = (await response.text()).trim()
+        if (!article) return
+        button.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(article)
+            status.textContent = 'Article and sources copied. Paste them into your chat.'
+          } catch {
+            status.textContent = 'Open Plain text to select and copy the article.'
+          }
+        })
+        button.hidden = false
+      } catch {
+        // The HTML article and direct text link work without this enhancement.
+      }
+    })()
+  </script>
+  {% endif %}
 </body>
 </html>
